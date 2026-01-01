@@ -1,7 +1,7 @@
 export default function Home() {
   return (
-    <div>
-      <h1>Hello World</h1>
-    </div>
+    <main className='container mx-auto p-4'>
+      <h1 className='text-2xl font-bold'>Project Template</h1>
+    </main>
   )
 }
